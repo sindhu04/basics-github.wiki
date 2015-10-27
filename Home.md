@@ -19,10 +19,9 @@
       
 4) Replace "shell_cmd" to "cmd" and paste the above path in the untitled.sublime-build file like below. (Note: Dont forget to put one more back slash after each slash)   
 
-
-	      {
+{
 		   "cmd": ["C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe", "$file"]
-	      }
+}
       
 5) Now save the file as chrome.sublime-build under the directory (Note: Please make sure that the directory under which you are saving the build file should be the below directory)   
 
