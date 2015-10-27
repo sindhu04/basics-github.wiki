@@ -1,6 +1,3 @@
-# Installing sublime Text 3 and configuring sublime text to open Html file in chrome on build  
-
-
 1) Install sublime Text 3 on your windows desktop  and open your text editor file using sublime.  
 
 
